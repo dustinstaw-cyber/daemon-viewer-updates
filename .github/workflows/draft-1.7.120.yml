@@ -31,4 +31,4 @@ jobs:
 
 # Native RenderTarget viewport verified at 150 percent desktop pixel ratio.
 
-# Client reference v3: native Blend textures and original black minimap background verified.
+# Client reference v4: native DungeonBlock UV1, lightmap multiplication and GPU pixel proof.

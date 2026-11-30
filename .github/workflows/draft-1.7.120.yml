@@ -31,4 +31,4 @@ jobs:
 
 # Native RenderTarget viewport verified at 150 percent desktop pixel ratio.
 
-# Client reference maps: DungeonBlock, TerrainVisible and native Environment roundtrip verified.
+# Client reference v2: native Blend material textures and complete texture dependencies verified.

@@ -35,3 +35,4 @@ jobs:
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
 
+# Public anonymous feed preflight excludes private draft metadata.

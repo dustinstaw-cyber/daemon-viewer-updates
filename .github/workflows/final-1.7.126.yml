@@ -36,3 +36,5 @@ jobs:
 
 
 # Public anonymous feed preflight excludes private draft metadata.
+
+# Compact anonymous feed; signed manifest includes every download checksum.

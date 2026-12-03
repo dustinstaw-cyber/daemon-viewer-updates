@@ -1,0 +1,1176 @@
+{
+  "version": "1.7.127",
+  "sourceArchives": [
+    "Glador_Boden_und_3D_Objekte.zip",
+    "Glador_Maps.zip"
+  ],
+  "sourceMaps": 96,
+  "includedMaps": [
+    {
+      "path": "demon_dungeon",
+      "sectors": 16,
+      "objects": 701
+    },
+    {
+      "path": "g2_map_legenda",
+      "sectors": 16,
+      "objects": 2604
+    },
+    {
+      "path": "glador_magicmap",
+      "sectors": 20,
+      "objects": 1508
+    },
+    {
+      "path": "glador_map_3",
+      "sectors": 25,
+      "objects": 1461
+    },
+    {
+      "path": "glador_new_dung1",
+      "sectors": 4,
+      "objects": 119
+    },
+    {
+      "path": "glador_new_dung2",
+      "sectors": 1,
+      "objects": 63
+    },
+    {
+      "path": "glador_new_dung3",
+      "sectors": 1,
+      "objects": 31
+    },
+    {
+      "path": "glador_pod_dt",
+      "sectors": 4,
+      "objects": 106
+    },
+    {
+      "path": "glador_wyprawy_map",
+      "sectors": 4,
+      "objects": 268
+    },
+    {
+      "path": "gold_dungeon",
+      "sectors": 9,
+      "objects": 403
+    },
+    {
+      "path": "ice_malygos",
+      "sectors": 9,
+      "objects": 96
+    },
+    {
+      "path": "kopalnia_gornicza_new",
+      "sectors": 9,
+      "objects": 445
+    },
+    {
+      "path": "metin2_guild_village",
+      "sectors": 4,
+      "objects": 155
+    },
+    {
+      "path": "metin2_map_wedding_01",
+      "sectors": 1,
+      "objects": 65
+    },
+    {
+      "path": "mushroom_dungeon_250",
+      "sectors": 9,
+      "objects": 638
+    },
+    {
+      "path": "plechito_football_dungeon",
+      "sectors": 4,
+      "objects": 74
+    },
+    {
+      "path": "plechito_halloween2020_dungeon",
+      "sectors": 9,
+      "objects": 197
+    },
+    {
+      "path": "pyramide_expowisko",
+      "sectors": 16,
+      "objects": 530
+    },
+    {
+      "path": "turniej_pvp_map",
+      "sectors": 4,
+      "objects": 442
+    },
+    {
+      "path": "wyspa_wedkarska",
+      "sectors": 4,
+      "objects": 648
+    }
+  ],
+  "excludedMaps": [
+    {
+      "path": "christmas_map2017",
+      "reasons": [
+        "Property fehlt: 2001210253",
+        "Property fehlt: 3254871527",
+        "Abhängigkeit ausgeschlossen: environment/christmas2017.msenv",
+        "Abhängigkeit ausgeschlossen: zone/plechi_env/ice/effect/warpgate.mse",
+        "Abhängigkeit ausgeschlossen: property/plechi_env/ice/effect/warpgate.pre"
+      ]
+    },
+    {
+      "path": "christmas_map2018",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: environment/christmas2018_2.msenv",
+        "Abhängigkeit ausgeschlossen: zone/plechi_env/christmas2018/effect/warp.mse",
+        "Abhängigkeit ausgeschlossen: property/plechi_env/christmas2018/effect/warp.pre"
+      ]
+    },
+    {
+      "path": "deep_underwater_cave",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: zone/plechi_dungeon/underwater_dungeon/effect/warp.mse",
+        "Abhängigkeit ausgeschlossen: property/plechi_dungeon/underwater_dungeon/effect/warp.pre"
+      ]
+    },
+    {
+      "path": "g2_apvp",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: tree/shye/grass/grass.spt",
+        "Abhängigkeit ausgeschlossen: property/shyeonline/tree/grass/grass.prt"
+      ]
+    },
+    {
+      "path": "g2_w_map_fish",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: tree/shye/grass/plant_bush2.spt",
+        "Abhängigkeit ausgeschlossen: property/shyeonline/tree/grass/plant_bush2.prt",
+        "Abhängigkeit ausgeschlossen: tree/shye/grass/plant_bush4.spt",
+        "Abhängigkeit ausgeschlossen: property/shyeonline/tree/grass/plant_bush4.prt",
+        "Abhängigkeit ausgeschlossen: tree/shye/grass/duester2.spt",
+        "Abhängigkeit ausgeschlossen: property/shyeonline/tree/grass/duester2.prt",
+        "Abhängigkeit ausgeschlossen: tree/shye/grass/palmbush.spt",
+        "Abhängigkeit ausgeschlossen: property/shyeonline/tree/grass/palmbush.prt",
+        "Abhängigkeit ausgeschlossen: tree/shye/grass/plant_bush.spt",
+        "Abhängigkeit ausgeschlossen: property/shyeonline/tree/grass/plant_bush.prt",
+        "Abhängigkeit ausgeschlossen: tree/shye/grass/plant_bush5.spt",
+        "Abhängigkeit ausgeschlossen: property/shyeonline/tree/grass/plant_bush5.prt",
+        "Abhängigkeit ausgeschlossen: tree/shye/grass/plant_bush3.spt",
+        "Abhängigkeit ausgeschlossen: property/shyeonline/tree/grass/plant_bush3.prt",
+        "Abhängigkeit ausgeschlossen: tree/shye/grass/grass5.spt",
+        "Abhängigkeit ausgeschlossen: property/shyeonline/tree/grass/grass5.prt",
+        "Abhängigkeit ausgeschlossen: tree/shye/officials/n2_curlypalm_rt_03.spt",
+        "Abhängigkeit ausgeschlossen: property/shyeonline/tree/official/n2_curlypalm_rt_03.prt",
+        "Abhängigkeit ausgeschlossen: tree/shye/officials/n2_coconutpalm_rt_02.spt",
+        "Abhängigkeit ausgeschlossen: property/shyeonline/tree/official/n2_coconutpalm_rt_02.prt",
+        "Abhängigkeit ausgeschlossen: tree/shye/grass/grasstest.spt"
+      ]
+    },
+    {
+      "path": "glador_magicmap_dungeon",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: zone/plechi_dungeon/magic_cave/effects/warp.mse",
+        "Abhängigkeit ausgeschlossen: property/plechi_dungeon/magic_cave/effects/warp.pre"
+      ]
+    },
+    {
+      "path": "glador_map_1",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: realis_models/worldboss_map1/tree/1.mse",
+        "Abhängigkeit ausgeschlossen: property/realis_models/worldboss_map1/tree/1.pre",
+        "Abhängigkeit ausgeschlossen: realis_models/worldboss_map1/tree/1.gr2",
+        "Abhängigkeit ausgeschlossen: property/realis_models/worldboss_map1/tree/1.prb",
+        "Abhängigkeit ausgeschlossen: realis_models/monkey_dungeon/treeobj/1.gr2",
+        "Abhängigkeit ausgeschlossen: property/realis_models/monkey_dungeon/treeobj/1.prb",
+        "Abhängigkeit ausgeschlossen: realis_models/monkey_dungeon/treeobj/1.mse",
+        "Abhängigkeit ausgeschlossen: property/realis_models/monkey_dungeon/treeobj/1.pre",
+        "Abhängigkeit ausgeschlossen: realis_models/worldboss_map3/houses/17.gr2",
+        "Abhängigkeit ausgeschlossen: property/realis_models/worldboss_map3/houses/17.prb",
+        "Abhängigkeit ausgeschlossen: realis_models/worldboss_map3/houses/12.gr2",
+        "Abhängigkeit ausgeschlossen: property/realis_models/worldboss_map3/houses/12.prb"
+      ]
+    },
+    {
+      "path": "glador_map_2",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: realis_models/desert_map/treeobj/4.mse",
+        "Abhängigkeit ausgeschlossen: property/realis_desert/treeobj/4.pre",
+        "Abhängigkeit ausgeschlossen: realis_models/desert_map/treeobj/15.mse",
+        "Abhängigkeit ausgeschlossen: property/realis_desert/treeobj/15.pre",
+        "Abhängigkeit ausgeschlossen: realis_models/desert_map/treeobj/5.mse",
+        "Abhängigkeit ausgeschlossen: property/realis_desert/treeobj/5.pre"
+      ]
+    },
+    {
+      "path": "glador_map_4",
+      "reasons": [
+        "Textur fehlt: d:\\ymir work\\terrainmaps\\0000000_alune_zywiol_4\\17.dds",
+        "Textur fehlt: d:\\ymir work\\terrainmaps\\0000000_alune_zywiol_4\\18.dds",
+        "Abhängigkeit ausgeschlossen: textureset/alu_farmmap_2.txt",
+        "Abhängigkeit ausgeschlossen: asek_alune/alune_2024/mapy_zywioly/map_wiatr/spt/4.spt",
+        "Abhängigkeit ausgeschlossen: property/horus_stuff_2025/stuff_2024/zywioly/map_wiatr/spt/03.prt",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/72.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/72.prb"
+      ]
+    },
+    {
+      "path": "glador_map_5",
+      "reasons": [
+        "Textur fehlt: d:\\ymir work\\terrainmaps\\0000000_alune_zywiol_4\\17.dds",
+        "Textur fehlt: d:\\ymir work\\terrainmaps\\0000000_alune_zywiol_4\\18.dds",
+        "Property fehlt: 81155709",
+        "Property fehlt: 81155710",
+        "Property fehlt: 81155705",
+        "Property fehlt: 81155707",
+        "Property fehlt: 81155708",
+        "Abhängigkeit ausgeschlossen: textureset/alu_farmmap_3.txt"
+      ]
+    },
+    {
+      "path": "glador_map_6",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: realis_models/ice_dungeon/crystal/2.gr2",
+        "Abhängigkeit ausgeschlossen: property/realis_models/ice_dungeon/crystal/2.prb"
+      ]
+    },
+    {
+      "path": "glador_map_7",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate02.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate02.pre"
+      ]
+    },
+    {
+      "path": "glador_new_dung4",
+      "reasons": [
+        "Property fehlt: 102379364",
+        "Abhängigkeit ausgeschlossen: property/01_mehok_magma/f1.pre"
+      ]
+    },
+    {
+      "path": "gnoll_glador",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: textureset/metin2_dawnmistwood.txt",
+        "Abhängigkeit ausgeschlossen: terrainmaps/dawnmistwood/dawnmistwood_field001.dds",
+        "Abhängigkeit ausgeschlossen: terrainmaps/dawnmistwood/dawnmistwood_stone001.dds",
+        "Abhängigkeit ausgeschlossen: terrainmaps/dawnmistwood/dawnmistwood_sand000.dds",
+        "Abhängigkeit ausgeschlossen: environment/dawnmistwood.msenv",
+        "Abhängigkeit ausgeschlossen: effect/etc/fall/fall_7.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/fall_7.pre"
+      ]
+    },
+    {
+      "path": "green_screen_map",
+      "reasons": [
+        "Textur fehlt: d:\\ymir work\\terrainmaps\\malygos_new_city\\field\\field 01.dds",
+        "Textur fehlt: d:\\ymir work\\terrainmaps\\malygos_new_city\\field\\field 02.dds",
+        "Textur fehlt: d:\\ymir work\\terrainmaps\\malygos_new_city\\field\\field 03.dds",
+        "Textur fehlt: d:\\ymir work\\terrainmaps\\malygos_new_city\\field\\field 04.dds",
+        "Textur fehlt: d:\\ymir work\\terrainmaps\\malygos_new_city\\grass\\grass 01.dds",
+        "Textur fehlt: d:\\ymir work\\terrainmaps\\malygos_new_city\\grass\\grass 02.dds",
+        "Textur fehlt: d:\\ymir work\\terrainmaps\\malygos_new_city\\grass\\grass 03.dds",
+        "Textur fehlt: d:\\ymir work\\terrainmaps\\malygos_new_city\\stone\\stone01.dds",
+        "Textur fehlt: d:\\ymir work\\terrainmaps\\malygos_new_city\\stone\\stone02.dds",
+        "Textur fehlt: d:\\ymir work\\terrainmaps\\malygos_new_city\\stone\\stone04.dds",
+        "Textur fehlt: d:\\ymir work\\terrainmaps\\malygos_new_city\\stone\\stone03.dds",
+        "Textur fehlt: d:\\ymir work\\terrainmaps\\malygos_new_city\\tile\\tile01.dds",
+        "Textur fehlt: d:\\ymir work\\terrainmaps\\malygos_new_city\\tile\\tile02.dds",
+        "Textur fehlt: d:\\ymir work\\terrainmaps\\malygos_new_city\\beach\\beach sand 01.dds",
+        "Textur fehlt: d:\\ymir work\\terrainmaps\\malygos_new_city\\beach\\beach sand 02.dds",
+        "Textur fehlt: d:\\ymir work\\terrainmaps\\malygos_new_city\\beach\\beach sand 03.dds",
+        "Textur fehlt: d:\\ymir work\\terrainmaps\\malygos_new_city\\tile\\tile03.dds",
+        "Abhängigkeit ausgeschlossen: textureset/green_screen.txt"
+      ]
+    },
+    {
+      "path": "guild_war_map1",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: effect/plechito/bg/water_fall00abig.mse",
+        "Abhängigkeit ausgeschlossen: property/plechi_env/effect/water_fall00abig.pre",
+        "Abhängigkeit ausgeschlossen: effect/plechito/bg/blue_warp.mse",
+        "Abhängigkeit ausgeschlossen: property/plechi_env/effect/blue_warp.pre"
+      ]
+    },
+    {
+      "path": "guild_war_map2",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: effect/plechito/bg/blue_warp.mse",
+        "Abhängigkeit ausgeschlossen: property/plechi_env/effect/blue_warp.pre"
+      ]
+    },
+    {
+      "path": "insect_map",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate01.mse",
+        "Abhängigkeit ausgeschlossen: property/00760_warpgate01.pre",
+        "Abhängigkeit ausgeschlossen: zone/insect/02.gr2",
+        "Abhängigkeit ausgeschlossen: property/insect/02.prb",
+        "Abhängigkeit ausgeschlossen: zone/insect/07.gr2",
+        "Abhängigkeit ausgeschlossen: property/insect/07.prb",
+        "Abhängigkeit ausgeschlossen: zone/insect/03.gr2",
+        "Abhängigkeit ausgeschlossen: property/insect/03.prb",
+        "Abhängigkeit ausgeschlossen: zone/insect/04.gr2",
+        "Abhängigkeit ausgeschlossen: property/insect/04.prb",
+        "Abhängigkeit ausgeschlossen: zone/insect/06.gr2",
+        "Abhängigkeit ausgeschlossen: property/insect/06.prb",
+        "Abhängigkeit ausgeschlossen: zone/insect/08.gr2",
+        "Abhängigkeit ausgeschlossen: property/insect/08.prb",
+        "Abhängigkeit ausgeschlossen: zone/insect/01.gr2",
+        "Abhängigkeit ausgeschlossen: property/insect/01.prb",
+        "Abhängigkeit ausgeschlossen: zone/insect/05.gr2",
+        "Abhängigkeit ausgeschlossen: property/insect/05.prb"
+      ]
+    },
+    {
+      "path": "kopalnia_glador",
+      "reasons": [
+        "Property fehlt: 1010764173",
+        "Abhängigkeit ausgeschlossen: zone/glador_kopalnia/02.gr2",
+        "Abhängigkeit ausgeschlossen: property/kopalnia_glador/02.prb",
+        "Abhängigkeit ausgeschlossen: zone/dark_elf_city/22.gr2",
+        "Abhängigkeit ausgeschlossen: property/kopalnia_glador/asek/22.prb",
+        "Abhängigkeit ausgeschlossen: zone/glador_kopalnia/03.gr2",
+        "Abhängigkeit ausgeschlossen: property/kopalnia_glador/03.prb",
+        "Abhängigkeit ausgeschlossen: zone/glador_kopalnia/01.gr2",
+        "Abhängigkeit ausgeschlossen: property/kopalnia_glador/01.prb",
+        "Abhängigkeit ausgeschlossen: zone/dark_elf_city/21.gr2",
+        "Abhängigkeit ausgeschlossen: property/kopalnia_glador/asek/21.prb"
+      ]
+    },
+    {
+      "path": "lacostia_exp_1",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: environment/lacostia_exp_1.msenv",
+        "Abhängigkeit ausgeschlossen: zone/desert/02.gr2",
+        "Abhängigkeit ausgeschlossen: property/desert/02.prb",
+        "Abhängigkeit ausgeschlossen: zone/desert/03.gr2",
+        "Abhängigkeit ausgeschlossen: property/desert/03.prb",
+        "Abhängigkeit ausgeschlossen: zone/desert/05.gr2",
+        "Abhängigkeit ausgeschlossen: property/desert/05.prb",
+        "Abhängigkeit ausgeschlossen: zone/desert/06.gr2",
+        "Abhängigkeit ausgeschlossen: property/desert/06.prb",
+        "Abhängigkeit ausgeschlossen: zone/desert/01.gr2",
+        "Abhängigkeit ausgeschlossen: property/desert/01.prb",
+        "Abhängigkeit ausgeschlossen: zone/desert/04.gr2",
+        "Abhängigkeit ausgeschlossen: property/desert/04.prb",
+        "Abhängigkeit ausgeschlossen: zone/mizune_object/exp1/01.gr2",
+        "Abhängigkeit ausgeschlossen: property/exp1/01.prb",
+        "Abhängigkeit ausgeschlossen: zone/mizune_object/exp1/04.gr2",
+        "Abhängigkeit ausgeschlossen: property/exp1/04.prb",
+        "Abhängigkeit ausgeschlossen: zone/mizune_object/exp1/05.gr2",
+        "Abhängigkeit ausgeschlossen: property/exp1/05.prb",
+        "Abhängigkeit ausgeschlossen: zone/mizune_object/exp1/08.gr2",
+        "Abhängigkeit ausgeschlossen: property/exp1/08.prb"
+      ]
+    },
+    {
+      "path": "magic_troll_cave",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: zone/plechi_dungeon/magic_cave/effects/warp.mse",
+        "Abhängigkeit ausgeschlossen: property/plechi_dungeon/magic_cave/effects/warp.pre"
+      ]
+    },
+    {
+      "path": "map_a2",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate03.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate03.pre",
+        "Abhängigkeit ausgeschlossen: zone/shyeonline/halloween/building/building_wood_tower.gr2",
+        "Abhängigkeit ausgeschlossen: zone/shyeonline/halloween/building/building_door.gr2",
+        "Abhängigkeit ausgeschlossen: zone/shyeonline/halloween/building/building_wood_fence.gr2",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate01.mse",
+        "Abhängigkeit ausgeschlossen: property/00760_warpgate01.pre",
+        "Kartendatei ausgeschlossen: map_a2/atlas.sub"
+      ]
+    },
+    {
+      "path": "map_dolina_orkow",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate01.mse",
+        "Abhängigkeit ausgeschlossen: property/00760_warpgate01.pre",
+        "Kartendatei ausgeschlossen: map_dolina_orkow/atlas.sub"
+      ]
+    },
+    {
+      "path": "map_dungeon_gnoll",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: textureset/map_dungoen_gnoll.txt",
+        "Abhängigkeit ausgeschlossen: terrainmaps/capedragonhead/capedragon_cliff003.dds",
+        "Abhängigkeit ausgeschlossen: terrainmaps/capedragonhead/capedragon_field003.dds",
+        "Abhängigkeit ausgeschlossen: terrainmaps/capedragonhead/CapeDragon_grass001.dds",
+        "Abhängigkeit ausgeschlossen: terrainmaps/capedragonhead/capedragon_grass002.dds",
+        "Abhängigkeit ausgeschlossen: terrainmaps/capedragonhead/capedragon_sand002.dds",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate01.mse",
+        "Abhängigkeit ausgeschlossen: property/00760_warpgate01.pre",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate02.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate02.pre",
+        "Abhängigkeit ausgeschlossen: zone/santhia_poust/totem.gr2"
+      ]
+    },
+    {
+      "path": "map_dungeon_las",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: environment/dark_cave.msenv",
+        "Abhängigkeit ausgeschlossen: zone/dungeon/ridack_dungeon/ridack_treemagique.gr2",
+        "Abhängigkeit ausgeschlossen: property/ridack_frammap/ridack_treemagique.prb",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate01.mse",
+        "Abhängigkeit ausgeschlossen: property/00760_warpgate01.pre"
+      ]
+    },
+    {
+      "path": "map_exp_16_temple",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: zone/asterios2/keyto_patch1/treppen/set_11_treppe.gr2",
+        "Abhängigkeit ausgeschlossen: property/keyto_patch1/treppen/treppe3.prb",
+        "Abhängigkeit ausgeschlossen: effect/etc/fall/fall_7.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/fall_7.pre",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate02.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate02.pre"
+      ]
+    },
+    {
+      "path": "map_exp_forrest",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate02.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate02.pre",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/72.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/72.prb",
+        "Abhängigkeit ausgeschlossen: zone/jungle/11.gr2",
+        "Abhängigkeit ausgeschlossen: property/jungle/11.prb",
+        "Abhängigkeit ausgeschlossen: zone/elf_city/06.gr2",
+        "Abhängigkeit ausgeschlossen: property/elf_city/06.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/74.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/74.prb",
+        "Abhängigkeit ausgeschlossen: zone/crest/01.gr2",
+        "Abhängigkeit ausgeschlossen: property/crest/01.prb",
+        "Abhängigkeit ausgeschlossen: zone/crest/02.gr2",
+        "Abhängigkeit ausgeschlossen: property/crest/02.prb",
+        "Abhängigkeit ausgeschlossen: zone/crest/03.gr2",
+        "Abhängigkeit ausgeschlossen: property/crest/03.prb",
+        "Abhängigkeit ausgeschlossen: zone/crest/04.gr2",
+        "Abhängigkeit ausgeschlossen: property/crest/04.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/13.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/13.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/14.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/14.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/20.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/20.prb",
+        "Abhängigkeit ausgeschlossen: effect/background/dawnmist_statue00_glow1.mse",
+        "Abhängigkeit ausgeschlossen: property/devils_dragon_island/dawnmist_statue00_glow1.pre"
+      ]
+    },
+    {
+      "path": "map_exp_gnolland",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate03.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate03.pre",
+        "Abhängigkeit ausgeschlossen: zone/santhia_poust/stan2.gr2",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate02.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate02.pre"
+      ]
+    },
+    {
+      "path": "map_exp_lemure_140",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: textureset/map_exp_lemure_140.txt",
+        "Abhängigkeit ausgeschlossen: terrainmaps/capedragonhead/capedragon_field003.dds",
+        "Abhängigkeit ausgeschlossen: terrainmaps/capedragonhead/capedragon_cliff003.dds",
+        "Abhängigkeit ausgeschlossen: terrainmaps/capedragonhead/capedragon_sand002.dds",
+        "Abhängigkeit ausgeschlossen: terrainmaps/bayblacksand/bayblacksand_rock001.dds",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate03.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate03.pre",
+        "Abhängigkeit ausgeschlossen: effect/etc/fall/fall_7.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/fall_7.pre",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate01.mse",
+        "Abhängigkeit ausgeschlossen: property/00760_warpgate01.pre",
+        "Kartendatei ausgeschlossen: map_exp_lemure_140/000000/shadowinc.map.dds",
+        "Kartendatei ausgeschlossen: map_exp_lemure_140/000001/shadowinc.map.dds",
+        "Kartendatei ausgeschlossen: map_exp_lemure_140/000002/shadowinc.map.dds",
+        "Kartendatei ausgeschlossen: map_exp_lemure_140/000003/shadowinc.map.dds",
+        "Kartendatei ausgeschlossen: map_exp_lemure_140/001000/shadowinc.map.dds",
+        "Kartendatei ausgeschlossen: map_exp_lemure_140/001001/shadowinc.map.dds",
+        "Kartendatei ausgeschlossen: map_exp_lemure_140/001002/shadowinc.map.dds",
+        "Kartendatei ausgeschlossen: map_exp_lemure_140/001003/shadowinc.map.dds",
+        "Kartendatei ausgeschlossen: map_exp_lemure_140/002000/shadowinc.map.dds",
+        "Kartendatei ausgeschlossen: map_exp_lemure_140/002001/shadowinc.map.dds",
+        "Kartendatei ausgeschlossen: map_exp_lemure_140/002002/shadowinc.map.dds",
+        "Kartendatei ausgeschlossen: map_exp_lemure_140/002003/shadowinc.map.dds",
+        "Kartendatei ausgeschlossen: map_exp_lemure_140/003000/shadowinc.map.dds",
+        "Kartendatei ausgeschlossen: map_exp_lemure_140/003001/shadowinc.map.dds",
+        "Kartendatei ausgeschlossen: map_exp_lemure_140/003002/shadowinc.map.dds",
+        "Kartendatei ausgeschlossen: map_exp_lemure_140/003003/shadowinc.map.dds"
+      ]
+    },
+    {
+      "path": "map_exp_manticore",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: textureset/metin2_dawnmistwood.txt",
+        "Abhängigkeit ausgeschlossen: terrainmaps/dawnmistwood/dawnmistwood_field001.dds",
+        "Abhängigkeit ausgeschlossen: terrainmaps/dawnmistwood/dawnmistwood_stone001.dds",
+        "Abhängigkeit ausgeschlossen: terrainmaps/dawnmistwood/dawnmistwood_sand000.dds",
+        "Abhängigkeit ausgeschlossen: environment/dawnmistwood.msenv",
+        "Abhängigkeit ausgeschlossen: effect/background/dawnmist_statue00_glow1.mse",
+        "Abhängigkeit ausgeschlossen: property/devils_dragon_island/dawnmist_statue00_glow1.pre",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate02.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate02.pre"
+      ]
+    },
+    {
+      "path": "map_glador_dung_220",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: effect/background/resource_group.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/resource_group.mse.pre",
+        "Abhängigkeit ausgeschlossen: zone/ridack_map/ridack_mapsnow/ridack_pillier.gr2",
+        "Abhängigkeit ausgeschlossen: property/ridack_snowmap/ridack_pillier.prb"
+      ]
+    },
+    {
+      "path": "map_glador_exp_210",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: zone/ridack_map/ridack_mapsnow/ridack_boat2.gr2",
+        "Abhängigkeit ausgeschlossen: property/ridack_snowmap/ridack_boat2.prb",
+        "Abhängigkeit ausgeschlossen: zone/ridack_map/ridack_mapsnow/ridack_pilliers.gr2",
+        "Abhängigkeit ausgeschlossen: property/ridack_snowmap/ridack_pilliers.prb",
+        "Abhängigkeit ausgeschlossen: zone/ridack_map/ridack_mapsnow/ridack_buffle.gr2",
+        "Abhängigkeit ausgeschlossen: property/ridack_snowmap/ridack_buffle.prb",
+        "Abhängigkeit ausgeschlossen: zone/ridack_map/ridack_mapsnow/ridack_statuezone.gr2",
+        "Abhängigkeit ausgeschlossen: property/ridack_snowmap/ridack_statuezone.prb",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate03.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate03.pre",
+        "Abhängigkeit ausgeschlossen: zone/ridack_map/ridack_mapsnow/ridack_boat.gr2",
+        "Abhängigkeit ausgeschlossen: property/ridack_snowmap/ridack_boat.prb"
+      ]
+    },
+    {
+      "path": "map_teleport_dungeon",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: zone/arishtatship/building/shipkf.gr2"
+      ]
+    },
+    {
+      "path": "metin2_desert_event",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate01.mse",
+        "Abhängigkeit ausgeschlossen: property/00760_warpgate01.pre",
+        "Abhängigkeit ausgeschlossen: effect/etc/fall/fall_7.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/fall_7.pre",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate03.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate03.pre",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate02.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate02.pre"
+      ]
+    },
+    {
+      "path": "metin2_map_a1",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate02.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate02.pre",
+        "Abhängigkeit ausgeschlossen: effect/etc/fall/fall_7.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/fall_7.pre",
+        "Abhängigkeit ausgeschlossen: effect/santhia_env/grass/grass_01.mse",
+        "Abhängigkeit ausgeschlossen: property/alistria/a1_018-stonelight-1.prb",
+        "Abhängigkeit ausgeschlossen: property/b/12/hay_01.gr2.prb"
+      ]
+    },
+    {
+      "path": "metin2_map_a1_halloween",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate02.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate02.pre",
+        "Abhängigkeit ausgeschlossen: effect/etc/fall/fall_7.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/fall_7.pre",
+        "Abhängigkeit ausgeschlossen: effect/santhia_env/grass/grass_01.mse",
+        "Abhängigkeit ausgeschlossen: property/alistria/a1_018-stonelight-1.prb",
+        "Abhängigkeit ausgeschlossen: zone/arg/10.gr2",
+        "Abhängigkeit ausgeschlossen: property/alistria/a1-013-6tower.prb",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate01.mse",
+        "Abhängigkeit ausgeschlossen: property/00760_warpgate01.pre"
+      ]
+    },
+    {
+      "path": "metin2_map_a1_ice",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate02.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate02.pre",
+        "Abhängigkeit ausgeschlossen: effect/etc/fall/fall_7.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/fall_7.pre",
+        "Abhängigkeit ausgeschlossen: zone/asekm1/35.gr2",
+        "Abhängigkeit ausgeschlossen: effect/santhia_env/grass/grass_01.mse",
+        "Abhängigkeit ausgeschlossen: property/alistria/a1_018-stonelight-1.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/47.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/47.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/74.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/74.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/34.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/34.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/35.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/35.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/36.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/36.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/37.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/37.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/39.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/39.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/40.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/40.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/42.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/42.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/45.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/45.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/49.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/49.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/50.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/50.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/54.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/54.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/56.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/56.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/59.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/59.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/60.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/60.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/66.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/64.prb",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate01.mse",
+        "Abhängigkeit ausgeschlossen: property/00760_warpgate01.pre"
+      ]
+    },
+    {
+      "path": "metin2_map_a1_old",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate02.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate02.pre",
+        "Abhängigkeit ausgeschlossen: effect/etc/fall/fall_7.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/fall_7.pre",
+        "Abhängigkeit ausgeschlossen: effect/santhia_env/grass/grass_01.mse",
+        "Abhängigkeit ausgeschlossen: property/alistria/a1_018-stonelight-1.prb",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate01.mse",
+        "Abhängigkeit ausgeschlossen: property/00760_warpgate01.pre"
+      ]
+    },
+    {
+      "path": "metin2_map_a1_s2old",
+      "reasons": [
+        "Umgebung fehlt: ridack_framsnow.msenv",
+        "Abhängigkeit ausgeschlossen: textureset/metin2_gc1.txt",
+        "Abhängigkeit ausgeschlossen: terrainmaps/capedragonhead/stone_tile_001.dds",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate02.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate02.pre",
+        "Abhängigkeit ausgeschlossen: effect/etc/fall/fall_7.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/fall_7.pre",
+        "Abhängigkeit ausgeschlossen: effect/santhia_env/grass/grass_01.mse",
+        "Abhängigkeit ausgeschlossen: property/alistria/a1_018-stonelight-1.prb",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate01.mse",
+        "Abhängigkeit ausgeschlossen: property/00760_warpgate01.pre"
+      ]
+    },
+    {
+      "path": "metin2_map_a3",
+      "reasons": [
+        "Property fehlt: 1707085274",
+        "Property fehlt: 3014559303",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate02.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate02.pre",
+        "Abhängigkeit ausgeschlossen: effect/etc/fall/fall_7.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/fall_7.pre",
+        "Abhängigkeit ausgeschlossen: asek_alune/alune_2024/mapy_zywioly/map_wiatr/spt_1/1.spt",
+        "Abhängigkeit ausgeschlossen: property/horus_stuff_2025/stuff_2024/zywioly/map_wiatr/spt_1/00.prt",
+        "Abhängigkeit ausgeschlossen: asek_alune/alune_2024/mapy_zywioly/map_wiatr/spt/4.spt",
+        "Abhängigkeit ausgeschlossen: property/horus_stuff_2025/stuff_2024/zywioly/map_wiatr/spt/03.prt",
+        "Abhängigkeit ausgeschlossen: zone/quarel_object/object/object/13.gr2",
+        "Abhängigkeit ausgeschlossen: property/quarel_object/object/13.prb",
+        "Abhängigkeit ausgeschlossen: asek_alune/alune_2024/mapy_zywioly/map_wiatr/spt/3.spt",
+        "Abhängigkeit ausgeschlossen: property/horus_stuff_2025/stuff_2024/zywioly/map_wiatr/spt/02.prt",
+        "Abhängigkeit ausgeschlossen: zone/shyeonline/tree/grass.mse",
+        "Abhängigkeit ausgeschlossen: property/shyeonline/tree/grass.pre",
+        "Abhängigkeit ausgeschlossen: asek_alune/alune_2024/mapy_zywioly/map_wiatr/spt_1/2.spt",
+        "Abhängigkeit ausgeschlossen: property/horus_stuff_2025/stuff_2024/zywioly/map_wiatr/spt_1/01.prt",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate01.mse",
+        "Abhängigkeit ausgeschlossen: property/00760_warpgate01.pre"
+      ]
+    },
+    {
+      "path": "metin2_map_c1",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate02.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate02.pre",
+        "Abhängigkeit ausgeschlossen: effect/etc/fall/fall_7.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/fall_7.pre",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate01.mse",
+        "Abhängigkeit ausgeschlossen: property/00760_warpgate01.pre",
+        "Abhängigkeit ausgeschlossen: effect/santhia_env/grass/grass_01.mse",
+        "Abhängigkeit ausgeschlossen: property/b/12/hay_01.gr2.prb"
+      ]
+    },
+    {
+      "path": "metin2_map_c1_halloween",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate02.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate02.pre",
+        "Abhängigkeit ausgeschlossen: effect/etc/fall/fall_7.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/fall_7.pre",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate01.mse",
+        "Abhängigkeit ausgeschlossen: property/00760_warpgate01.pre"
+      ]
+    },
+    {
+      "path": "metin2_map_c1_ice",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate02.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate02.pre",
+        "Abhängigkeit ausgeschlossen: effect/etc/fall/fall_7.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/fall_7.pre",
+        "Abhängigkeit ausgeschlossen: zone/asekm1/35.gr2",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate01.mse",
+        "Abhängigkeit ausgeschlossen: property/00760_warpgate01.pre",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/79.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/79.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/80.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/80.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/35.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/35.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/37.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/37.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/40.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/40.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/43.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/43.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/49.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/49.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/54.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/54.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/60.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/60.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/68.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/68.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/70.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/70.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/74.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/74.prb"
+      ]
+    },
+    {
+      "path": "metin2_map_c1_old",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate02.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate02.pre",
+        "Abhängigkeit ausgeschlossen: effect/etc/fall/fall_7.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/fall_7.pre",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate01.mse",
+        "Abhängigkeit ausgeschlossen: property/00760_warpgate01.pre"
+      ]
+    },
+    {
+      "path": "metin2_map_c1_s2old",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: textureset/g2_m1.txt",
+        "Abhängigkeit ausgeschlossen: terrainmaps/capedragonhead/stone_tile_001.dds",
+        "Abhängigkeit ausgeschlossen: tree/shye/bush/shrubenglishholly.spt",
+        "Abhängigkeit ausgeschlossen: property/shyeonline/tree/bush/shrubenglishholly.prt",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate02.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate02.pre",
+        "Abhängigkeit ausgeschlossen: effect/etc/fall/fall_7.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/fall_7.pre",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate01.mse",
+        "Abhängigkeit ausgeschlossen: property/00760_warpgate01.pre",
+        "Abhängigkeit ausgeschlossen: tree/shye/bush/shrubjaphoneysucklesu.spt",
+        "Abhängigkeit ausgeschlossen: property/shyeonline/tree/bush/shrubjaphoneysucklesu.prt",
+        "Abhängigkeit ausgeschlossen: tree/shye/bush/shrubdaphnesu.spt",
+        "Abhängigkeit ausgeschlossen: property/shyeonline/tree/bush/shrubdaphnesu.prt"
+      ]
+    },
+    {
+      "path": "metin2_map_c3",
+      "reasons": [
+        "Property fehlt: 1707085274",
+        "Abhängigkeit ausgeschlossen: effect/etc/fall/fall_7.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/fall_7.pre",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate02.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate02.pre",
+        "Abhängigkeit ausgeschlossen: asek_alune/alune_2024/mapy_zywioly/map_wiatr/spt_1/1.spt",
+        "Abhängigkeit ausgeschlossen: property/horus_stuff_2025/stuff_2024/zywioly/map_wiatr/spt_1/00.prt",
+        "Abhängigkeit ausgeschlossen: asek_alune/alune_2024/mapy_zywioly/map_wiatr/spt/4.spt",
+        "Abhängigkeit ausgeschlossen: property/horus_stuff_2025/stuff_2024/zywioly/map_wiatr/spt/03.prt",
+        "Abhängigkeit ausgeschlossen: zone/quarel_object/object/object/13.gr2",
+        "Abhängigkeit ausgeschlossen: property/quarel_object/object/13.prb",
+        "Abhängigkeit ausgeschlossen: asek_alune/alune_2024/mapy_zywioly/map_wiatr/spt/3.spt",
+        "Abhängigkeit ausgeschlossen: property/horus_stuff_2025/stuff_2024/zywioly/map_wiatr/spt/02.prt",
+        "Abhängigkeit ausgeschlossen: asek_alune/alune_2024/mapy_zywioly/map_wiatr/spt_1/2.spt",
+        "Abhängigkeit ausgeschlossen: property/horus_stuff_2025/stuff_2024/zywioly/map_wiatr/spt_1/01.prt",
+        "Abhängigkeit ausgeschlossen: zone/shyeonline/tree/grass.mse",
+        "Abhängigkeit ausgeschlossen: property/shyeonline/tree/grass.pre",
+        "Abhängigkeit ausgeschlossen: zone/shyeonline/decoration/carriages/04.gr2",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate01.mse",
+        "Abhängigkeit ausgeschlossen: property/00760_warpgate01.pre"
+      ]
+    },
+    {
+      "path": "metin2_map_cyklop",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: textureset/metin2_capedragonhead.txt",
+        "Abhängigkeit ausgeschlossen: terrainmaps/capedragonhead/CapeDragon_grass001.dds",
+        "Abhängigkeit ausgeschlossen: terrainmaps/capedragonhead/capedragon_grass002.dds",
+        "Abhängigkeit ausgeschlossen: terrainmaps/capedragonhead/capedragon_field003.dds",
+        "Abhängigkeit ausgeschlossen: terrainmaps/capedragonhead/capedragon_sand002.dds",
+        "Abhängigkeit ausgeschlossen: terrainmaps/capedragonhead/stone_tile_002.dds",
+        "Abhängigkeit ausgeschlossen: terrainmaps/capedragonhead/capedragon_cliff003.dds",
+        "Abhängigkeit ausgeschlossen: terrainmaps/capedragonhead/stone_tile_001.dds",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate03.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate03.pre",
+        "Abhängigkeit ausgeschlossen: zone/devils_dragon_island/thing_bag_01.gr2",
+        "Abhängigkeit ausgeschlossen: property/devils_dragon_island/thing/thing_bag_01.prb",
+        "Abhängigkeit ausgeschlossen: zone/devils_dragon_island/thing_bag_00.gr2",
+        "Abhängigkeit ausgeschlossen: property/devils_dragon_island/thing/thing_bag_00.prb"
+      ]
+    },
+    {
+      "path": "metin2_map_deviltower1",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: textureset/metin2_map_deviltower1.txt",
+        "Abhängigkeit ausgeschlossen: terrainmaps/dungeon/field 01.DDS",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate01.mse",
+        "Abhängigkeit ausgeschlossen: property/00760_warpgate01.pre"
+      ]
+    },
+    {
+      "path": "metin2_map_grota",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: textureset/map_setao.txt",
+        "Abhängigkeit ausgeschlossen: terrainmaps/capedragonhead/capedragon_field003.dds",
+        "Abhängigkeit ausgeschlossen: terrainmaps/capedragonhead/capedragon_cliff003.dds",
+        "Abhängigkeit ausgeschlossen: terrainmaps/capedragonhead/capedragon_sand002.dds",
+        "Abhängigkeit ausgeschlossen: terrainmaps/bayblacksand/bayblacksand_rock001.dds",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate01.mse",
+        "Abhängigkeit ausgeschlossen: property/00760_warpgate01.pre",
+        "Abhängigkeit ausgeschlossen: zone/arg/10.gr2",
+        "Abhängigkeit ausgeschlossen: property/alistria/a1-013-6tower.prb",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate03.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate03.pre"
+      ]
+    },
+    {
+      "path": "metin2_map_guild_01",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: effect/etc/fall/fall_7.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/fall_7.pre",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate01.mse",
+        "Abhängigkeit ausgeschlossen: property/00760_warpgate01.pre"
+      ]
+    },
+    {
+      "path": "metin2_map_guild_02",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate02.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate02.pre"
+      ]
+    },
+    {
+      "path": "metin2_map_n_desert_01",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate01.mse",
+        "Abhängigkeit ausgeschlossen: property/00760_warpgate01.pre",
+        "Abhängigkeit ausgeschlossen: effect/etc/fall/fall_7.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/fall_7.pre",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate03.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate03.pre",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate02.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate02.pre"
+      ]
+    },
+    {
+      "path": "metin2_map_n_flame_dragon",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: textureset/metin2_map_n_flame_dragon_01.txt",
+        "Abhängigkeit ausgeschlossen: terrainmaps/dungeon/field 01.DDS"
+      ]
+    },
+    {
+      "path": "metin2_map_nusluck01",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: textureset/metin2_wl_01.txt",
+        "Abhängigkeit ausgeschlossen: terrainmaps/g/field/field 06.dds",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate01.mse",
+        "Abhängigkeit ausgeschlossen: property/00760_warpgate01.pre"
+      ]
+    },
+    {
+      "path": "metin2_map_oxevent",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: zone/arg/10.gr2",
+        "Abhängigkeit ausgeschlossen: property/alistria/a1-013-6tower.prb"
+      ]
+    },
+    {
+      "path": "metin2_map_spiderdungeon",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: textureset/metin2_map_spiderd.txt",
+        "Abhängigkeit ausgeschlossen: terrainmaps/dungeon/field 01.DDS",
+        "Abhängigkeit ausgeschlossen: zone/plechi_dungeon/halloween2024/effect/9.mse",
+        "Abhängigkeit ausgeschlossen: property/plechi_dungeon/halloween2024/effect/9.pre",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate01.mse",
+        "Abhängigkeit ausgeschlossen: property/00760_warpgate01.pre",
+        "Abhängigkeit ausgeschlossen: effect/spider_dungeon/plechi_web6.mse",
+        "Abhängigkeit ausgeschlossen: property/spider_dungeon/effects/plechi_web6.pre",
+        "Abhängigkeit ausgeschlossen: 01_alune_maps/1/f3.mse",
+        "Abhängigkeit ausgeschlossen: property/01_alune/1/f3.pre"
+      ]
+    },
+    {
+      "path": "metin2_map_spiderdungeon_02",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: textureset/metin2_n_saguidungeon.txt",
+        "Abhängigkeit ausgeschlossen: terrainmaps/dungeon/field 01.DDS",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate03.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate03.pre"
+      ]
+    },
+    {
+      "path": "metin2_map_sungzi",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate03.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate03.pre"
+      ]
+    },
+    {
+      "path": "metin2_map_swiatynia",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate02.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate02.pre",
+        "Abhängigkeit ausgeschlossen: zone/expowisko_malygos/08.gr2",
+        "Abhängigkeit ausgeschlossen: property/expowisko_malygos/08.prb"
+      ]
+    },
+    {
+      "path": "metin2_map_t1",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate03_1.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate03_1.pre"
+      ]
+    },
+    {
+      "path": "metin2_map_t2",
+      "reasons": [
+        "Textur fehlt: D:\\YMIR WORK\\terrainmaps\\G\\field\\field 03.dds",
+        "Textur fehlt: D:\\YMIR WORK\\terrainmaps\\G\\field\\field 04.dds",
+        "Textur fehlt: D:\\YMIR WORK\\terrainmaps\\G\\field\\grass 01.dds",
+        "Abhängigkeit ausgeschlossen: textureset/metin2_map_t2.txt"
+      ]
+    },
+    {
+      "path": "metin2_map_t3",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: textureset/metin2_map_t3.txt",
+        "Abhängigkeit ausgeschlossen: terrainmaps/g/field/field 06.dds"
+      ]
+    },
+    {
+      "path": "metin2_map_t4",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: textureset/metin2_map_t3.txt",
+        "Abhängigkeit ausgeschlossen: terrainmaps/g/field/field 06.dds"
+      ]
+    },
+    {
+      "path": "metin2_map_ww",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: textureset/metin2_map_deviltower1.txt",
+        "Abhängigkeit ausgeschlossen: terrainmaps/dungeon/field 01.DDS",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate01.mse",
+        "Abhängigkeit ausgeschlossen: property/00760_warpgate01.pre"
+      ]
+    },
+    {
+      "path": "mushroom_exp",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: zone/plechi_dungeon/plant_dungeon/effect/warp.mse",
+        "Abhängigkeit ausgeschlossen: property/plechi_dungeon/plant_dungeon/effect/warp.pre"
+      ]
+    },
+    {
+      "path": "nephrite_cave",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: zone/plechi_dungeon/nephrite_cave/effects/warp.mse",
+        "Abhängigkeit ausgeschlossen: property/plechi_dungeon/nephrite_cave/effects/warp.pre"
+      ]
+    },
+    {
+      "path": "plant_dungeon",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: zone/plechi_env/grass/grass_green16a.mse",
+        "Abhängigkeit ausgeschlossen: property/plechi_env/grass/grass_green16a.pre",
+        "Abhängigkeit ausgeschlossen: zone/plechi_dungeon/plant_dungeon/effect/warp.mse",
+        "Abhängigkeit ausgeschlossen: property/plechi_dungeon/plant_dungeon/effect/warp.pre",
+        "Abhängigkeit ausgeschlossen: zone/plechi_dungeon/plant_dungeon/effect/sunlight00.mse",
+        "Abhängigkeit ausgeschlossen: property/plechi_dungeon/plant_dungeon/effect/sunlight00.pre"
+      ]
+    },
+    {
+      "path": "plechi_since_exp_160",
+      "reasons": [
+        "Textur fehlt: d:\\ymir work\\terrainmaps\\plechi_env_map\\grass\\grass01.dds",
+        "Abhängigkeit ausgeschlossen: textureset/plechi_summer2018_map.txt",
+        "Abhängigkeit ausgeschlossen: terrainmaps/capedragonhead/stone_tile_001.dds",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate03.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate03.pre"
+      ]
+    },
+    {
+      "path": "plechito_halloween2020_map",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate03.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate03.pre"
+      ]
+    },
+    {
+      "path": "plechito_pyramide_dungeon",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate03.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate03.pre",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate02.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate02.pre",
+        "Abhängigkeit ausgeschlossen: zone/plechi_dungeon/pyramide_dungeon/effects/shine00.mse"
+      ]
+    },
+    {
+      "path": "slime_cave",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: zone/plechi_dungeon/slime_cave/gold_treasure00c.gr2",
+        "Abhängigkeit ausgeschlossen: property/plechi_dungeon/slime_cave/gold_treasure00c.prb"
+      ]
+    },
+    {
+      "path": "summer_dung",
+      "reasons": [
+        "Property fehlt: 888224109",
+        "Property fehlt: 888224108",
+        "Property fehlt: 888224110",
+        "Property fehlt: 888224111",
+        "Property fehlt: 888224112",
+        "Property fehlt: 2477282888",
+        "Property fehlt: 2477282887",
+        "Property fehlt: 2477282886",
+        "Property fehlt: 2477282885",
+        "Property fehlt: 2477282883",
+        "Property fehlt: 122763469",
+        "Property fehlt: 781000837",
+        "Property fehlt: 781000836",
+        "Property fehlt: 1337000309",
+        "Property fehlt: 888224081",
+        "Property fehlt: 888224104",
+        "Property fehlt: 888224106",
+        "Property fehlt: 888224105",
+        "Property fehlt: 888224102",
+        "Property fehlt: 888224103",
+        "Property fehlt: 888224114",
+        "Property fehlt: 888224113"
+      ]
+    },
+    {
+      "path": "summer_map",
+      "reasons": [
+        "Property fehlt: 888224081",
+        "Property fehlt: 888224092",
+        "Property fehlt: 888224093",
+        "Property fehlt: 888224094",
+        "Property fehlt: 888224095",
+        "Property fehlt: 888224096",
+        "Property fehlt: 888224098",
+        "Property fehlt: 888224099",
+        "Property fehlt: 888224100",
+        "Property fehlt: 888224102",
+        "Property fehlt: 888224103",
+        "Property fehlt: 888224104",
+        "Property fehlt: 888224105",
+        "Property fehlt: 888224106",
+        "Property fehlt: 888224107",
+        "Property fehlt: 2477282882",
+        "Property fehlt: 2477282883",
+        "Property fehlt: 2477282885",
+        "Property fehlt: 2477282887",
+        "Property fehlt: 2477282888",
+        "Property fehlt: 2477282988",
+        "Property fehlt: 888224097",
+        "Property fehlt: 888224101"
+      ]
+    },
+    {
+      "path": "temple",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: zone/temple/01.gr2",
+        "Abhängigkeit ausgeschlossen: property/temple/01.prb",
+        "Abhängigkeit ausgeschlossen: zone/temple/02.gr2",
+        "Abhängigkeit ausgeschlossen: property/temple/02.prb",
+        "Abhängigkeit ausgeschlossen: zone/temple/03.gr2",
+        "Abhängigkeit ausgeschlossen: property/temple/03.prb",
+        "Abhängigkeit ausgeschlossen: zone/temple/04.gr2",
+        "Abhängigkeit ausgeschlossen: property/temple/04.prb",
+        "Abhängigkeit ausgeschlossen: zone/temple/05.gr2",
+        "Abhängigkeit ausgeschlossen: property/temple/05.prb",
+        "Abhängigkeit ausgeschlossen: zone/temple/07.gr2",
+        "Abhängigkeit ausgeschlossen: property/temple/07.prb",
+        "Abhängigkeit ausgeschlossen: zone/temple/08.gr2",
+        "Abhängigkeit ausgeschlossen: property/temple/08.prb",
+        "Abhängigkeit ausgeschlossen: zone/temple/10.gr2",
+        "Abhängigkeit ausgeschlossen: property/temple/10.prb",
+        "Abhängigkeit ausgeschlossen: zone/temple/11.gr2",
+        "Abhängigkeit ausgeschlossen: property/temple/11.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/95.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/95.prb",
+        "Abhängigkeit ausgeschlossen: zone/jungle/06.gr2",
+        "Abhängigkeit ausgeschlossen: property/jungle/06.prb",
+        "Abhängigkeit ausgeschlossen: zone/temple/06.gr2",
+        "Abhängigkeit ausgeschlossen: property/temple/06.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/12.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/12.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/32.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/32.prb",
+        "Abhängigkeit ausgeschlossen: zone/temple/09.gr2",
+        "Abhängigkeit ausgeschlossen: property/temple/09.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/08.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/08.prb",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/20.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/20.prb",
+        "Abhängigkeit ausgeschlossen: zone/monkey/03.gr2",
+        "Abhängigkeit ausgeschlossen: property/monkey/03.prb",
+        "Abhängigkeit ausgeschlossen: zone/jungle/04.gr2",
+        "Abhängigkeit ausgeschlossen: property/jungle/04.prb",
+        "Abhängigkeit ausgeschlossen: zone/jungle/05.gr2",
+        "Abhängigkeit ausgeschlossen: property/jungle/05.prb",
+        "Abhängigkeit ausgeschlossen: effect/background/warpgate02.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/warpgate02.pre",
+        "Abhängigkeit ausgeschlossen: zone/new_obj/72.gr2",
+        "Abhängigkeit ausgeschlossen: property/new_obj/72.prb"
+      ]
+    },
+    {
+      "path": "valentine_dungeon2020",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: zone/plechi_dungeon/valentine2020/effect/warp.mse",
+        "Abhängigkeit ausgeschlossen: property/plechi_dungeon/valentine2020/effect/warp.pre",
+        "Abhängigkeit ausgeschlossen: effect/etc/fall/waterwheel_big.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/waterwheel_big.mse.pre"
+      ]
+    },
+    {
+      "path": "valentine2019_map",
+      "reasons": [
+        "Abhängigkeit ausgeschlossen: zone/plechi_env/valentine2019/effect/warp.mse",
+        "Abhängigkeit ausgeschlossen: property/plechi_env/valentine2019/effect/warp.pre",
+        "Abhängigkeit ausgeschlossen: effect/etc/fall/fall_7.mse",
+        "Abhängigkeit ausgeschlossen: property/b/eff/fall_7.pre"
+      ]
+    }
+  ],
+  "originalModelsIncluded": 4193,
+  "catalogModelEntries": 4615,
+  "groundFiles": 959,
+  "additionalGroundMaterials": 579,
+  "filesVerified": 22517,
+  "signatureVerified": true,
+  "existingSolarisMaps": 36,
+  "existingSolarisGroundMaterials": 640,
+  "missingProperties": 0,
+  "validation": "Native Modellextraktion und GR2-Client-Lebensdauerprüfung, Texturdekodierung, Kollisionsparser, Effektparser, Kartenladen und transitive Abhängigkeitsprüfung. Kein vollständiger visueller Clientvergleich.",
+  "optionalSkyFacesVerified": true,
+  "standaloneMapExportVerified": true
+}

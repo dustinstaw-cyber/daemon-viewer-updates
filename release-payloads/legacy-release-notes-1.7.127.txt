@@ -1,0 +1,42 @@
+v1.7.125
+
+Daemon M2 Tool 1.7.125 – Bereinigte Solaris2-Bodentexturen
+
+Die bisherige automatische Solaris2-Texturauswahl wird durch genau 640 unterschiedliche Bodentexturen aus Solaris2_Bodentexturen_BEREINIGT ersetzt. Die 240 Duplikate, vier schwarzen Hilfstexturen und die bisher darin sichtbaren Modelltexturen/Minimapbilder werden nicht als neue Bodenmaterialien angeboten. Bereits verwendete Ressourcen bleiben für vorhandene Karten und Modelle auflösbar.
+
+Die Originalformate und Texturbytes bleiben erhalten. Alle 640 Originale und PNG-Vorschauen wurden dekodiert; die neue Auswahl enthält keine doppelten Pixelinhalte oder rein schwarzen Bilder. 36 vorhandene Karten sowie Bemalen, Speichern und erneutes Laden wurden geprüft.
+
+Der zusätzliche signierte Download umfasst rund 84 MB. Bereits installierte Solaris2-Karten und Objekte werden weiterverwendet. Eigene Projekte, Bibliotheken und Einstellungen bleiben erhalten.
+
+Ab Version 1.7.124 wird ein kleiner Datei-Patch verwendet. Ältere Versionen erhalten automatisch das vollständige Installationspaket. Dadurch bleibt die Update-Antwort auch für ältere Updater unter deren Größenlimit.
+
+
+----------------------------------------
+
+v1.7.120
+
+Karten: native Modellmaße, Terrain-Splat und Kartenexport
+
+Korrekturpatch 1.7.120. Die unten genannten Daten-, Modell- und Exportprüfungen sind bestanden. Eine vollständige visuelle 1:1-Übereinstimmung mit dem WorldEditor und dem Client ist weiterhin offen.
+
+- GR2-Kartenmodelle verwenden die native Granny-Restpose einschließlich Knochen- und Meshtransformationen, ohne automatische Normalisierung.
+- Neue Bäume übernehmen Größe und Varianz aus der SPT-Datei. Umgebungseffekte werden nicht mehr automatisch auf Zielmaße skaliert. Explizite Benutzerskalierung bleibt verfügbar.
+- Native AreaData-Positionen bleiben beim Wiederöffnen maßgeblich. Die Vorschau verwendet dieselbe ganzzahlige native Rotation wie der Export.
+- Vorhandene MDATR-Kollisionen werden unverändert übernommen. Fehlende Modelle werden beim Speichern nicht mehr still entfernt.
+- Terrain verwendet geordnete native Splat-Masken. Künstlicher Texturbump entfällt.
+- Minimap und Atlas enthalten Wasser unabhängig von der Editor-Sichtbarkeit und keine Sperrflächen- oder Texturprüfanzeigen.
+- Gespeicherte Karten erhalten bei Bedarf MapProperty.txt und eine im Kartenordner auflösbare Environment-Datei.
+- Beim Kartenwechsel werden die Properties der geöffneten Karte neu aufgelöst. Gleiche Property-IDs anderer Karten überschreiben ihre Modellpfade und Baumgrößen nicht mehr. Ein ausdrücklich fehlendes Original wird nicht durch einen fremden Cache-Eintrag ersetzt.
+- Native DungeonBlock-Properties (.prd / dungeonblockfile) werden geladen, indexiert, gesichert und mit ihrem ursprünglichen Typ exportiert.
+- TerrainVisible 0 bleibt in der Vorschau und beim Minimap-/Atlas-Rendern wirksam.
+- Environment-Namen wie A1.msenv werden zuerst bei der Karte, dann im nativen environment-Ordner aufgelöst. Der vollständige Export stellt eine im Kartenordner erreichbare Environment-Datei bereit.
+- Bei mehrfach vergebenen Property-IDs bleibt ein fehlendes späteres Original sichtbar als Fehler. Nachgeladene Ressourcen behalten Property-Typ, Baumgröße und Varianz.
+- Verschachtelte native GR2-Blend-Materialien liefern ihre tatsächliche Diffuse-Textur statt einer grauen Ersatzfläche. Diffuse- und Opacity-Ressourcen werden beim Kartenexport vollständig mitgeführt; die Vorschau behandelt diese Gruppen als Blend-Materialien.
+- Freie Minimap-Flächen verwenden Schwarz wie die geprüfte Original-Dungeonminimap statt der grauen Editor-Hintergrundfarbe.
+- DungeonBlock-Modelle behalten den nativen zweiten UV-Kanal. Ihre zweite Textur wird wie im untersuchten nativen Dungeon-Ladeweg mit der Oberfläche multipliziert, einschließlich korrekter Farbumrechnung für Bildschirm und Minimap-Renderziel. Ein GPU-Test prüft die resultierenden Farbbytes.
+
+Zusätzlicher Clientvergleich: Vier Originalmaps aus den tatsächlich registrierten Myron2-Paketen (66 Sektoren, 2.741 Platzierungen). Dungeon und Wüstenmap bestehen den Speicher-/Öffnungsroundtrip; bei Farm- und Gildenmap verhindern fehlende referenzierte Originalressourcen einen unvollständigen Speicherexport. Der native DungeonBlock mit 41.440 Vertices stimmt in beiden Granny-Ladern exakt überein; vollständiger Dungeonexport und isolierte Vorschau/Minimap sind geprüft. Das ist kein Live-Rendernachweis im Myron2-Fenster.
+
+Prüfung: 48 Sektoren, 750 Platzierungen und 120 Properties der bereitgestellten Desktop-Map. 117 GR2-Modelle mit 2.200.207 Vertices stimmen zwischen Daemon-Granny und ReMIX-v60-Granny überein. Zusätzlich SPT-Maßroundtrip, Karten-Speicherroundtrip, WebGL-Minimap einschließlich Fehlerfall und isolierter Installationstest des signierten Dateipatches.
+
+Offene Abnahme: Vollständiger direkter Vergleich derselben Karte im Daemon-Fenster, ReMIX und Myron2. Beleuchtung, Schatten, Wasser und Effektdarstellung sind noch nicht als identisch nachgewiesen. Die bereitgestellte Desktop-Map und die untersuchten Myron2-Pakete besitzen unterschiedliche Datenstände. Bereits früher skalierte Modelle oder veränderte MDATR-Dateien lassen sich ohne Originalressourcen nicht rückwirkend rekonstruieren.

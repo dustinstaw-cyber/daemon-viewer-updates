@@ -30,3 +30,5 @@ jobs:
 
 
 
+
+# Keep large signed resource parts outside the legacy application metadata feed.

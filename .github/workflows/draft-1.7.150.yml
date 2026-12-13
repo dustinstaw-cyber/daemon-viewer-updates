@@ -1,4 +1,4 @@
-name: Build verified Map1 Ehrenpodest Daemon M2 Tool 1.7.150
+name: Build Map1 Ehrenpodest with repeat placement fix for Daemon M2 Tool 1.7.150
 on:
   push:
     branches: [main]
@@ -32,3 +32,4 @@ jobs:
 
 
 # Keep large signed resource parts outside the legacy application metadata feed.
+

@@ -1,4 +1,4 @@
-name: Build Map1 Dachwelten und Winterfest for Daemon M2 Tool 1.7.153
+name: Build snow geometry and Map1 Dachwelten und Winterfest for Daemon M2 Tool 1.7.153
 on:
   push:
     branches: [main]

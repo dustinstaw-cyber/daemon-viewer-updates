@@ -33,3 +33,5 @@ jobs:
 
 # Keep large signed resource parts outside the legacy application metadata feed.
 
+
+# Verify the Frostfall V2 content signature and both supported baselines.
